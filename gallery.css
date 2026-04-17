@@ -1,0 +1,227 @@
+/* Gallery Page Specific Styles */
+
+.gallery-page {
+    min-height: 100vh;
+    background: var(--color-marfil);
+    padding: 4rem 2rem;
+}
+
+/* Gallery Masonry Grid */
+.gallery-masonry {
+    column-count: 3;
+    column-gap: 1.5rem;
+    margin-bottom: 5rem;
+}
+
+.gallery-item {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+    animation: fadeInUp 0.6s ease both;
+}
+
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.gallery-card:hover .gallery-image img {
+    transform: scale(1.05);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    color: white;
+}
+
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay-text {
+    transform: translateY(20px);
+    transition: transform 0.3s ease 0.1s;
+}
+
+.gallery-card:hover .gallery-overlay-text {
+    transform: translateY(0);
+}
+
+.gallery-title {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.gallery-category {
+    font-size: 0.75rem;
+    color: #D4A574;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Call to Action */
+.gallery-cta {
+    max-width: 900px;
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease;
+}
+
+.cta-card {
+    background: white;
+    padding: 3rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.cta-card h2 {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    color: var(--color-guindo);
+    margin-bottom: 1rem;
+}
+
+.cta-card p {
+    color: var(--color-marron-medio);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--color-guindo);
+    color: var(--color-marfil);
+    font-family: var(--font-title);
+    font-size: 1.125rem;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: var(--color-bordo);
+    transform: scale(1.05);
+}
+
+/* Lightbox Modal (Optional Enhancement) */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-content {
+    max-width: 90vw;
+    max-height: 90vh;
+    position: relative;
+}
+
+.lightbox-image {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: -3rem;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.lightbox-close:hover {
+    transform: scale(1.2) rotate(90deg);
+}
+
+.lightbox-info {
+    color: white;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.lightbox-title {
+    font-family: var(--font-title);
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.lightbox-category {
+    font-size: 0.875rem;
+    color: #D4A574;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .gallery-masonry {
+        column-count: 2;
+    }
+
+    .cta-card {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .gallery-page {
+        padding: 2rem 1rem;
+    }
+
+    .gallery-masonry {
+        column-count: 1;
+    }
+
+    .cta-card {
+        padding: 1.5rem;
+    }
+
+    .cta-card h2 {
+        font-size: 1.5rem;
+    }
+}

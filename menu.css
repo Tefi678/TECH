@@ -1,0 +1,209 @@
+/* Menu Page Specific Styles */
+
+.menu-page {
+    min-height: 100vh;
+    background: var(--color-marfil);
+    padding: 4rem 2rem;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeInUp 0.8s ease;
+}
+
+.page-title {
+    font-family: var(--font-title);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: var(--color-guindo);
+    margin-bottom: 1rem;
+}
+
+.page-subtitle {
+    font-size: 1.125rem;
+    color: var(--color-marron-medio);
+}
+
+/* Search Section */
+.search-section {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    animation: fadeInUp 0.6s ease 0.2s both;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 1rem;
+    font-size: 1.25rem;
+    color: var(--color-guindo);
+}
+
+.search-input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    background: white;
+    border: 2px solid var(--color-beige);
+    color: var(--color-marron);
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--color-guindo);
+}
+
+/* Filter Section */
+.filter-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    animation: fadeInUp 0.6s ease 0.4s both;
+}
+
+.filter-btn {
+    padding: 0.75rem 1.5rem;
+    font-family: var(--font-title);
+    font-size: 1rem;
+    background: white;
+    color: var(--color-guindo);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: var(--color-beige);
+    transform: scale(1.05);
+}
+
+.filter-btn.active {
+    background: var(--color-guindo);
+    color: var(--color-marfil);
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.menu-card {
+    background: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.6s ease both;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card-image {
+    position: relative;
+    height: 256px;
+    overflow: hidden;
+}
+
+.menu-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.menu-card:hover .menu-card-image img {
+    transform: scale(1.1);
+}
+
+.image-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+}
+
+.menu-card-price {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    background: var(--color-guindo);
+    color: var(--color-marfil);
+    padding: 0.5rem 1rem;
+    font-family: var(--font-title);
+    font-size: 1.125rem;
+}
+
+.menu-card-content {
+    padding: 1.5rem;
+}
+
+.menu-card-category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-verde);
+    margin-bottom: 0.5rem;
+}
+
+.menu-card-title {
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    color: var(--color-guindo);
+    margin-bottom: 0.5rem;
+}
+
+.menu-card-description {
+    color: var(--color-marron-medio);
+    line-height: 1.6;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: 4rem 2rem;
+    animation: fadeIn 0.5s ease;
+}
+
+.no-results h2 {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    color: var(--color-marron-medio);
+    margin-bottom: 0.5rem;
+}
+
+.no-results p {
+    color: var(--color-marron-medio);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-page {
+        padding: 2rem 1rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-section {
+        gap: 0.5rem;
+    }
+
+    .filter-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+}
