@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Hacienda del Té Huayllani - Menú</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Desktop -->
+    <aside class="sidebar">
+        <div class="sidebar-border-top"></div>
+        
+        <a href="index.html" class="sidebar-logo">
+            <div class="logo-circle">
+                <img src="logo.png" alt="Logo La Hacienda">
+            </div>
+            <div class="logo-title">La Hacienda del Té</div>
+            <div class="logo-subtitle">HUAYLLANI</div>
+        </a>
+        
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Inicio</span>
+            </a>
+            <a href="menu.html" class="nav-item active">
+                <span class="nav-icon">📖</span>
+                <span class="nav-label">Menú</span>
+                <div class="nav-indicator"></div>
+            </a>
+            <a href="gallery.html" class="nav-item">
+                <span class="nav-icon">🖼️</span>
+                <span class="nav-label">Galería</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-quote">
+            <p>"Siempre hay un tiempo para tomar un buen té"</p>
+        </div>
+        
+        <div class="sidebar-border-bottom"></div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <a href="index.html" class="mobile-logo">
+            <div class="mobile-logo-circle">
+                <img src="https://via.placeholder.com/40" alt="Logo">
+            </div>
+            <div class="mobile-logo-text">
+                <div class="mobile-title">La Hacienda del Té</div>
+                <div class="mobile-subtitle">HUAYLLANI</div>
+            </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle">
+            <span class="hamburger"></span>
+        </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-nav-item">🏠 Inicio</a>
+        <a href="menu.html" class="mobile-nav-item active">📖 Menú</a>
+        <a href="gallery.html" class="mobile-nav-item">🖼️ Galería</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="menu-page">
+            <div class="container">
+                <!-- Header -->
+                <div class="page-header">
+                    <h1 class="page-title">Nuestro Menú</h1>
+                    <p class="page-subtitle">Descubre nuestra selección de bebidas, tés y comida artesanal</p>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-section">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="searchInput" placeholder="Buscar productos..." class="search-input">
+                    </div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="filter-section">
+                    <button class="filter-btn active" data-category="Todos">Todos</button>
+                    <button class="filter-btn" data-category="Bebidas">Bebidas</button>
+                    <button class="filter-btn" data-category="Comida">Comida</button>
+                    <button class="filter-btn" data-category="Té">Té</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Items will be populated by JavaScript -->
+                </div>
+
+                <!-- No Results Message -->
+                <div class="no-results" id="noResults" style="display: none;">
+                    <h2>No se encontraron productos</h2>
+                    <p>Intenta con otra búsqueda o categoría</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-logo-circle">
+                        <img src="logo.png" alt="Logo">
+                    </div>
+                    <div class="footer-title">La Hacienda del Té Huayllani</div>
+                </div>
+                <p class="footer-tagline">Tradición y sabor en cada taza</p>
+                <p class="footer-copyright">© 2026 La Hacienda del Té Huayllani. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Hacienda del Té Huayllani - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="global-login">
+    <a href="login.html" class="login-btn">
+        <span class="login-icon">👤</span>
+        <span class="login-text">Iniciar Sesión</span>
+    </a>
+</div>
+    <!-- Sidebar Desktop -->
+    <aside class="sidebar">
+        <div class="sidebar-border-top"></div>
+        
+        <!-- Logo Section -->
+        <a href="index.html" class="sidebar-logo">
+            <div class="logo-circle">
+                <img src="image/logo.png" alt="Logo La Hacienda">
+            </div>
+            <div class="logo-title">La Hacienda del Té</div>
+            <div class="logo-subtitle">HUAYLLANI</div>
+        </a>
+        
+        <!-- Navigation -->
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item active">
+                <span class="nav-icon">📖</i></span>
+                <span class="nav-label">Inicio</span>
+                <div class="nav-indicator"></div>
+            </a>
+            <a href="menu.html" class="nav-item">
+                <span class="nav-icon">📖</span>
+                <span class="nav-label">Menú</span>
+            </a>
+            <a href="gallery.html" class="nav-item">
+                <span class="nav-icon">🖼️</span>
+                <span class="nav-label">Galería</span>
+            </a>
+        </nav>
+        
+        <!-- Decorative Quote -->
+        <div class="sidebar-quote">
+            <p>"Siempre hay un tiempo para tomar un buen té"</p>
+        </div>
+        
+        <div class="sidebar-border-bottom"></div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <a href="index.html" class="mobile-logo">
+            <div class="mobile-logo-circle">
+                <img src="https://via.placeholder.com/40" alt="Logo">
+            </div>
+            <div class="mobile-logo-text">
+                <div class="mobile-title">La Hacienda del Té</div>
+                <div class="mobile-subtitle">HUAYLLANI</div>
+            </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle">
+            <span class="hamburger"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-nav-item active">🏠 Inicio</a>
+        <a href="menu.html" class="mobile-nav-item">📖 Menú</a>
+        <a href="gallery.html" class="mobile-nav-item">🖼️ Galería</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-image">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepmqdSa7iDREXQQ8EgOGYXTK8Imm1ykPu7wYplrxktuCvy6G_lsTdVNL3iI95xSzb8bd8AKtlgTZ9qlFaUcpMYztuQRbzftHNeohEJlry218_mio--7oJnbNhCcGZK6vqeqedNp=s680-w680-h510-rw" alt="Interior">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">La Hacienda del Té</h1>
+                <div class="hero-subtitle">HUAYLLANI</div>
+                <p class="hero-text">Siempre hay un tiempo para tomar un buen Té</p>
+                <a href="#about" class="hero-button">Descubre Nuestra Historia</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">Quiénes Somos</h2>
+                        <div class="text-content">
+                            <p class="lead">La Hacienda del Té Huayllani nace del amor por las tradiciones ancestrales y el arte del café y té de calidad excepcional.</p>
+                            <p>Fundada en el corazón de nuestra comunidad, somos más que una cafetería: somos un espacio donde las generaciones se encuentran, donde cada taza cuenta una historia y donde el tiempo se detiene para disfrutar de los placeres simples de la vida.</p>
+                            <p>Nuestros granos de café provienen de las alturas andinas, seleccionados cuidadosamente y tostados con métodos artesanales que respetan el sabor auténtico. Nuestros tés son mezclas exclusivas que combinan hierbas locales con recetas tradicionales transmitidas de generación en generación.</p>
+                            <p class="highlight">Cada visita es una experiencia única, un viaje que honra nuestras raíces.</p>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqW_yKH1MQrsuQ3XbToXX0B69dnm-8GLFe4i9cHzLEYgYGNADhWYLr-ZfL1nWhK_4sWRQq4t16JT7PIbr31f1nUTXAp3bTrLsAf1spdAlDV-Nicim09aLBpXp1n6DmgZgaf-HbG=w289-h312-n-k-no" alt="Interior acogedor">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferencial Section -->
+        <section class="section diferencial">
+            <div class="container">
+                <h2 class="section-title center white">Diferencial</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Origen Único</h3>
+                        <p>Trabajamos directamente con productores locales, asegurando que cada hoja de té y grano de café respete los ciclos naturales de la tierra boliviana.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Ambiente Histórico</h3>
+                        <p>No solo servimos bebidas; ofrecemos un refugio de paz. Nuestra arquitectura y decoración están diseñadas para transportarte a la calma de las antiguas haciendas.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Maestría Artesanal</h3>
+                        <p>Desde el tostado del café hasta el tiempo exacto de infusión de nuestras mezclas herbales, cada detalle es supervisado por expertos apasionados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Products Section - Zig Zag -->
+        <section class="section products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title center">Nuestros Productos Destacados</h2>
+                    <p class="section-subtitle">Selecciones exclusivas que definen nuestra excelencia</p>
+                </div>
+
+                <!-- Product 1 -->
+                <div class="product-item">
+                    <div class="product-badge">01</div>
+                    <div class="product-image">
+                        <div class="image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1775476792778-c86bfd29ba12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Café Especial">
+                            <div class="image-overlay"></div>
+                            <div class="corner-tl"></div>
+                            <div class="corner-br"></div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-line"></div>
+                        <h3>Café Especial de Altura</h3>
+                        <p>Granos seleccionados de las montañas andinas, tostado artesanal</p>
+                        <div class="product-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Artesanal</span>
+                            <span class="tag">Origen Local</span>
+                        </div>
+                        <div class="product-quote">
+                            <p>De las alturas andinas a tu taza</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-item reverse">
+                    <div class="product-badge right">02</div>
+                    <div class="product-image">
+                        <div class="image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1759356864606-cf371a5ba5f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Té Herbal">
+                            <div class="image-overlay"></div>
+                            <div class="corner-tl"></div>
+                            <div class="corner-br"></div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-line"></div>
+                        <h3>Té Herbal Huayllani</h3>
+                        <p>Mezcla exclusiva de hierbas locales y tradicionales</p>
+                        <div class="product-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Artesanal</span>
+                            <span class="tag">Origen Local</span>
+                        </div>
+                        <div class="product-quote">
+                            <p>Tradición herbal en cada sorbo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-item">
+                    <div class="product-badge">03</div>
+                    <div class="product-image">
+                        <div class="image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1637029567716-6c6775c341e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800" alt="Espresso">
+                            <div class="image-overlay"></div>
+                            <div class="corner-tl"></div>
+                            <div class="corner-br"></div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-line"></div>
+                        <h3>Espresso Tradicional</h3>
+                        <p>Preparado con maestría en nuestra máquina italiana</p>
+                        <div class="product-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Artesanal</span>
+                            <span class="tag">Origen Local</span>
+                        </div>
+                        <div class="product-quote">
+                            <p>Maestría italiana, pasión boliviana</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="section location">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title center">Encuéntranos</h2>
+                    <p class="section-subtitle">Te esperamos en nuestro acogedor espacio</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.570370015258!2d-66.1515069!3d-17.3843945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e37405d9219637%3A0x360cfa4301b17dc0!2sHuayllani%20la%20Hacienda%20del%20t%C3%A9!5e0!3m2!1ses-419!2sbo!4v1775786048699!5m2!1ses-419!2sbo" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <div class="location-info">
+                        <div class="info-block">
+                            <h3>⏰ Horarios de Atención</h3>
+                            <div class="hours">
+                                <div class="hour-row">
+                                    <span>Lunes - Viernes</span>
+                                    <span class="time">7:00 AM - 9:00 PM</span>
+                                </div>
+                                <div class="hour-row">
+                                    <span>Sábados</span>
+                                    <span class="time">8:00 AM - 10:00 PM</span>
+                                </div>
+                                <div class="hour-row">
+                                    <span>Domingos</span>
+                                    <span class="time">9:00 AM - 8:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>📍 Dirección</h3>
+                            <p>Av Oquendo, Cochabamba<br>Cochabamba, Bolivia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact">
+            <div class="container center">
+                <h2 class="section-title white">Contáctanos</h2>
+
+                <div class="contact-buttons">
+                    <a href="tel:+59179366535" class="contact-btn">📞 +591 79366535</a>
+                    <a href="mailto:info@haciendahuayllani.com" class="contact-btn">✉️ info@haciendahuayllani.com</a>
+                </div>
+
+                <div class="social-section">
+                    <h3 class="social-title">Síguenos en Redes Sociales</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/huayllanilahaciendadelte/" target="_blank" class="social-icon instagram">📷</a>
+                        <a href="https://www.facebook.com/huayllanilahaciendadelte/" target="_blank" class="social-icon facebook">👤</a>
+                        <a href="https://www.tiktok.com/@huayllanilahaciendadelte" target="_blank" class="social-icon tiktok">🎵</a>
+                        <a href="https://wa.me/79366535" target="_blank" class="social-icon whatsapp">💬</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-logo-circle">
+                        <img src="logo.png" alt="Logo">
+                    </div>
+                    <div class="footer-title">La Hacienda del Té Huayllani</div>
+                </div>
+                <p class="footer-tagline">Tradición y sabor en cada taza</p>
+                <p class="footer-copyright">© 2026 La Hacienda del Té Huayllani. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </main>
+    <script src="script/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
