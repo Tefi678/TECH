@@ -44,61 +44,77 @@ a {
     text-decoration: none;
     color: inherit;
 }
+.icon {
+    font-size: 30px;
+}
 /*Login*/
 
 .global-login {
     position: fixed;
-    top: 20px;
-    right: 20px;
-    z-index: 2000; /* Asegura que esté por encima de todo */
+    top: 25px;
+    right: 25px;
+    z-index: 2000;
 }
 
-/* Estilo del Botón */
 .login-btn {
     display: flex;
     align-items: center;
-    gap: 8px;
-    background-color: rgba(255, 255, 255, 0.9); /* Fondo semi-transparente */
-    padding: 10px 18px;
+    gap: 12px; /* Más espacio entre icono y texto */
+    background-color: var(--color-marfil);
+    padding: 8px 20px;
     border-radius: 50px;
-    text-decoration: none;
-    color: #2c3e50; /* Color oscuro elegante */
-    font-family: 'Crimson Text', serif;
+    color: var(--color-marron);
+    font-family: var(--font-title); /* Usamos la fuente de títulos para elegancia */
     font-weight: 600;
     font-size: 14px;
     letter-spacing: 1px;
     text-transform: uppercase;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    transition: all 0.3s ease;
-    border: 1px solid #d4af37; /* Color dorado para el borde */
-}
-
-/* Efecto Hover */
-.login-btn:hover {
-    background-color: #d4af37;
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1.5px solid transparent;
 }
 
 .login-icon {
-    font-size: 16px;
+    font-size: 20px; /* Reducimos el tamaño para que no desborde */
+    display: flex;
+    align-items: center;
+    color: var(--color-guindo); /* Color de acento para el icono */
+}
+
+/* Efecto Hover mejorado */
+.login-btn:hover {
+    background-color: var(--color-guindo);
+    color: var(--color-marfil);
+    transform: translateY(-3px) scale(1.02);
+    border-color: var(--color-guindo);
+}
+
+.login-btn:hover .login-icon {
+    color: var(--color-marfil); /* El icono cambia a blanco al pasar el mouse */
 }
 
 /* Ajustes para Móviles */
 @media (max-width: 768px) {
     .global-login {
-        top: 15px;
-        right: 70px; /* Se mueve a la izquierda para no tapar el menú hamburguesa */
+        top: 12px;
+        right: 75px; /* Evita que tape el menú hamburguesa */
     }
     
     .login-text {
-        display: none; /* En móviles pequeños ocultamos el texto para ahorrar espacio */
+        display: none;
     }
     
     .login-btn {
         padding: 10px;
-        border-radius: 50%; /* Se vuelve circular en móviles */
+        width: 45px;
+        height: 45px;
+        justify-content: center;
+        border-radius: 50%;
+    }
+
+    .login-icon {
+        font-size: 22px;
+        margin: 0;
     }
 }
 
